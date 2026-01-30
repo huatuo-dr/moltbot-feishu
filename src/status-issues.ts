@@ -2,7 +2,7 @@
  * Diagnostic issues collector for Feishu channel.
  */
 
-import type { ChannelAccountSnapshot, ChannelStatusIssue } from "clawdbot/plugin-sdk";
+import type { ChannelAccountSnapshot, ChannelStatusIssue } from "openclaw/plugin-sdk";
 
 type FeishuAccountStatus = {
   accountId?: unknown;

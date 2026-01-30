@@ -4,7 +4,7 @@
  * Connects Feishu bots via WebSocket long-connection (no public server required).
  */
 
-import type { ClawdbotPluginApi } from "clawdbot/plugin-sdk";
+import type { OpenClawPluginApi } from "openclaw/plugin-sdk";
 
 import { feishuDock, feishuPlugin } from "./src/channel.js";
 import { setFeishuRuntime } from "./src/runtime.js";
@@ -22,7 +22,7 @@ const plugin = {
     required: ["appId", "appSecret"] as const,
     additionalProperties: false as const,
   },
-  register(api: ClawdbotPluginApi) {
+  register(api: OpenClawPluginApi) {
     setFeishuRuntime(api.runtime);
 
     // If plugin-level config has appId/appSecret, start the client eagerly

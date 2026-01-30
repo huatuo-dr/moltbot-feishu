@@ -6,7 +6,7 @@
  */
 
 import * as Lark from "@larksuiteoapi/node-sdk";
-import type { ClawdbotConfig } from "clawdbot/plugin-sdk";
+import type { ClawdbotConfig } from "openclaw/plugin-sdk";
 
 import type { ResolvedFeishuAccount } from "./types.js";
 import { isDuplicate } from "./dedup.js";

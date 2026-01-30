@@ -1,9 +1,9 @@
 /**
- * Type declarations for clawdbot/plugin-sdk.
+ * Type declarations for openclaw/plugin-sdk.
  * These are minimal declarations to satisfy TypeScript.
  */
 
-declare module "clawdbot/plugin-sdk" {
+declare module "openclaw/plugin-sdk" {
   export interface PluginRuntime {
     log?: {
       info?: (msg: string) => void;

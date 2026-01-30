@@ -22,6 +22,7 @@
     "noImplicitAny": false
   },
   "include": [
+    "temp-plugin-sdk.d.ts",
     "index.ts",
     "src/**/*.ts"
   ],
